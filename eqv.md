@@ -27,11 +27,12 @@ eqv True False
 <br>
 <br>
 
+
 ## References
 
-- [Boolean opeartors: QBasic 1.1](https:--www.qbasic.net/en/reference/qb11/Operators/htm)
-- [Eqv operator: Microsoft Docs](https:--docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
+- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/htm)
+- [Eqv operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
 
-[⇔]: https:--en.wikipedia.org/wiki/Logical_biconditional
+[⇔]: https://en.wikipedia.org/wiki/Logical_biconditional
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#eqv
 [:blue_book:]: https://github.com/elmw/extra-boolean/wiki/eqv
