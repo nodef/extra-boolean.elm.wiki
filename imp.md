@@ -1,7 +1,9 @@
 Checks if antecedent => consequent (x => y). [:newspaper:] [:blue_book:]
 
+<br>
+
 ```elm
-imp(x, y);
+imp x y
 -- x: antecedent
 -- y: consequent
 ```
@@ -9,27 +11,27 @@ imp(x, y);
 ```elm
 import Boolean exposing (..)
 
-imp(false, false);
--- true
+imp False False
+-- True
 
-imp(false, true);
--- true
+imp False True
+-- True
 
-imp(true, true);
--- true
+imp True True
+-- True
 
-imp(true, false);
--- false
+imp True False
+-- False
 ```
 
-### references
+<br>
+<br>
+
+## References
 
 - [Boolean opeartors: QBasic 1.1](https:--www.qbasic.net/en/reference/qb11/Operators/htm)
 - [Imp operator: Microsoft Docs](https:--docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
 
 [=>]: https:--en.wikipedia.org/wiki/Material_conditional
-[:running:]: https:--npm.runkit.com/@extra-boolean/imp
-[:vhs:]: https:--asciinema.org/a/337223
-[:package:]: https:--www.npmjs.com/package/@extra-boolean/imp
-[:moon:]: https:--www.npmjs.com/package/@extra-boolean/imp.min
-[:ledger:]: https:--unpkg.com/@extra-boolean/imp/
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#imp
+[:blue_book:]: https://github.com/elmw/extra-boolean/wiki/imp

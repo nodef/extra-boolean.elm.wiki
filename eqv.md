@@ -1,7 +1,9 @@
-Checks if antecedent <=> consequent (x <=> y). [:newspaper:] [:blue_book:]
+Checks if antecedent ⇔ consequent (x ⇔ y). [:newspaper:] [:blue_book:]
+
+<br>
 
 ```elm
-eqv(x, y);
+eqv x y
 -- x: antecedent
 -- y: consequent
 ```
@@ -9,27 +11,27 @@ eqv(x, y);
 ```elm
 import Boolean exposing (..)
 
-eqv(false, false);
--- true
+eqv False False
+-- True
 
-eqv(true, true);
--- true
+eqv True True
+-- True
 
-eqv(false, true);
--- false
+eqv False True
+-- False
 
-eqv(true, false);
--- false
+eqv True False
+-- False
 ```
 
-### references
+<br>
+<br>
+
+## References
 
 - [Boolean opeartors: QBasic 1.1](https:--www.qbasic.net/en/reference/qb11/Operators/htm)
 - [Eqv operator: Microsoft Docs](https:--docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
 
-[<=>]: https:--en.wikipedia.org/wiki/Logical_biconditional
-[:running:]: https:--npm.runkit.com/@extra-boolean/eqv
-[:vhs:]: https:--asciinema.org/a/337222
-[:package:]: https:--www.npmjs.com/package/@extra-boolean/eqv
-[:moon:]: https:--www.npmjs.com/package/@extra-boolean/eqv.min
-[:ledger:]: https:--unpkg.com/@extra-boolean/eqv/
+[⇔]: https:--en.wikipedia.org/wiki/Logical_biconditional
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#eqv
+[:blue_book:]: https://github.com/elmw/extra-boolean/wiki/eqv
