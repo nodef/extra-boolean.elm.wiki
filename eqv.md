@@ -1,11 +1,11 @@
-Checks if antecedent ⇔ consequent (x ⇔ y). [:newspaper:] [:blue_book:]
+Check if antecedent ⇔ consequent (x ⇔ y). [:newspaper:] [:blue_book:]
 
 <br>
 
 ```elm
-eqv x y
--- x: antecedent
--- y: consequent
+eqv a b
+-- a: antecedent
+-- b: consequent
 ```
 
 ```elm
@@ -30,9 +30,10 @@ eqv True False
 
 ## References
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/htm)
+- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Eqv operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
+- [Logical biconditional]: https://en.wikipedia.org/wiki/Logical_biconditional
+- [Logical equality](https://en.wikipedia.org/wiki/Logical_equality)
 
-[⇔]: https://en.wikipedia.org/wiki/Logical_biconditional
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#eqv
 [:blue_book:]: https://github.com/elmw/extra-boolean/wiki/eqv

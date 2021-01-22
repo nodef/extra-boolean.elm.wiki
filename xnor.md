@@ -1,0 +1,38 @@
+Check if even no. of values are true. [:newspaper:] [:blue_book:]
+
+<br>
+
+```elm
+xnor[n] a b ...
+-- a: a boolean value
+-- b: another boolean value
+```
+
+```elm
+import Boolean exposing (..)
+
+xnor True True
+-- True
+
+xnor False False
+-- True
+
+xnor True False
+-- False
+
+xnor False True
+-- False
+```
+
+<br>
+<br>
+
+
+## References
+
+- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
+- [XNOR gate](https://en.wikipedia.org/wiki/XNOR_gate)
+
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#xnor
+[:blue_book:]: https://github.com/elmw/extra-boolean/wiki/xnor

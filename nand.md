@@ -1,0 +1,38 @@
+Check if any value is false. [:newspaper:] [:blue_book:]
+
+<br>
+
+```elm
+nand[n] a b ...
+-- a: a boolean value
+-- b: another boolean value
+```
+
+```elm
+import Boolean exposing (..)
+
+nand True False
+-- True
+
+nand False True
+-- True
+
+nand False False
+-- True
+
+nand True True
+-- False
+```
+
+<br>
+<br>
+
+
+## References
+
+- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [And operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/and-operator)
+- [NAND gate](https://en.wikipedia.org/wiki/NAND_gate)
+
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#nand
+[:blue_book:]: https://github.com/elmw/extra-boolean/wiki/nand

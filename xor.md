@@ -1,21 +1,27 @@
-Gets [exclusive-or] of 2 boolean values. [:newspaper:] [:blue_book:]
+Check if odd no. of values are true. [:newspaper:] [:blue_book:]
 
 <br>
 
 ```elm
-xor x y
--- x: first
--- y: second
+xor[n] a b ...
+-- a: a boolean value
+-- b: another boolean value
 ```
 
 ```elm
 import Boolean exposing (..)
 
+xor True False
+-- True
+
+xor False True
+-- True
+
 xor True True
 -- False
 
-xor True False
--- True
+xor False False
+-- False
 ```
 
 <br>
@@ -24,9 +30,10 @@ xor True False
 
 ## References
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/htm)
+- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
+- [XOR gate](https://en.wikipedia.org/wiki/XOR_gate)
+- [Exclusive or](https://en.wikipedia.org/wiki/Exclusive_or)
 
-[exclusive-or]: https://en.wikipedia.org/wiki/Exclusive_or
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#xor
 [:blue_book:]: https://github.com/elmw/extra-boolean/wiki/xor

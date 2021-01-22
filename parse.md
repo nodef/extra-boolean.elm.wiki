@@ -1,4 +1,4 @@
-Converts string to  [:newspaper:] [:blue_book:]
+Converts string to boolean. [:newspaper:] [:blue_book:]
 
 <br>
 

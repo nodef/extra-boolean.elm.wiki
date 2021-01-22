@@ -1,0 +1,38 @@
+Check if all values are false. [:newspaper:] [:blue_book:]
+
+<br>
+
+```elm
+nor[n] a b ...
+-- a: a boolean value
+-- b: another boolean value
+```
+
+```elm
+import Boolean exposing (..)
+
+nor False False
+-- True
+
+nor True True
+-- False
+
+nor True False
+-- False
+
+nor False True
+-- False
+```
+
+<br>
+<br>
+
+
+## References
+
+- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [Or operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/or-operator)
+- [NOR gate](https://en.wikipedia.org/wiki/NOR_gate)
+
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#nor
+[:blue_book:]: https://github.com/elmw/extra-boolean/wiki/nor
