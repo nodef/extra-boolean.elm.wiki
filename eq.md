@@ -1,4 +1,5 @@
 Check if antecedent ⇔ consequent (x ⇔ y). [:newspaper:] [:blue_book:]
+> Similar: [imply], [eq].
 
 <br>
 
@@ -37,3 +38,6 @@ eq True False
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#eq
 [:blue_book:]: https://github.com/elmw/extra-boolean/wiki/eq
+
+[imply]: https://github.com/elmw/extra-boolean/wiki/imply
+[eq]: https://github.com/elmw/extra-boolean/wiki/eq

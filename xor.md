@@ -1,4 +1,6 @@
 Check if odd no. of values are true. [:newspaper:] [:blue_book:]
+> Similar: [xor], [xnor].<br>
+> Similar: [and], [or], [not], [xor].
 
 <br>
 
@@ -37,3 +39,9 @@ xor False False
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#xor
 [:blue_book:]: https://github.com/elmw/extra-boolean/wiki/xor
+
+[and]: https://github.com/elmw/extra-boolean/wiki/and
+[or]: https://github.com/elmw/extra-boolean/wiki/or
+[not]: https://github.com/elmw/extra-boolean/wiki/not
+[xor]: https://github.com/elmw/extra-boolean/wiki/xor
+[xnor]: https://github.com/elmw/extra-boolean/wiki/xnor

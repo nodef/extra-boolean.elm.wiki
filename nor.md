@@ -1,4 +1,6 @@
 Check if all values are false. [:newspaper:] [:blue_book:]
+> Similar: [or], [nor].<br>
+> Similar: [and], [or], [not], [xor].
 
 <br>
 
@@ -36,3 +38,9 @@ nor False True
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#nor
 [:blue_book:]: https://github.com/elmw/extra-boolean/wiki/nor
+
+[and]: https://github.com/elmw/extra-boolean/wiki/and
+[or]: https://github.com/elmw/extra-boolean/wiki/or
+[not]: https://github.com/elmw/extra-boolean/wiki/not
+[xor]: https://github.com/elmw/extra-boolean/wiki/xor
+[nor]: https://github.com/elmw/extra-boolean/wiki/nor

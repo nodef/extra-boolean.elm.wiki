@@ -1,5 +1,5 @@
 Count no. of true values. [:newspaper:] [:blue_book:]
-> Can be used to implement one-hot / one-cold detector.
+> Can be used to implement one-hot / one-cold detector.<br>
 
 <br>
 

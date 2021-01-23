@@ -1,4 +1,6 @@
 Check if antecedent ⇏ consequent (a ⇏ b). [:newspaper:] [:blue_book:]
+> Similar: [imply], [nimply].<br>
+> Similar: [imply], [eq].
 
 <br>
 
@@ -36,3 +38,7 @@ nimply False False
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-boolean/latest/Boolean#nimply
 [:blue_book:]: https://github.com/elmw/extra-boolean/wiki/nimply
+
+[imply]: https://github.com/elmw/extra-boolean/wiki/imply
+[eq]: https://github.com/elmw/extra-boolean/wiki/eq
+[nimply]: https://github.com/elmw/extra-boolean/wiki/nimply
