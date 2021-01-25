@@ -13,16 +13,16 @@ select[n] i a b ...
 import Boolean exposing (..)
 
 select 0 True False
--- True
+-- True   ^
 
 select 1 True False
--- False
+-- False        ^
 
 select4 1 True True False False
--- True
+-- True         ^
 
 select4 2 True True False False
--- False
+-- False              ^
 ```
 
 <br>
