@@ -6,8 +6,8 @@ Check if all values are true. [:newspaper:] [:blue_book:]
 
 ```elm
 and[n] a b ...
--- a: a boolean value
--- b: another boolean value
+-- a: 1st boolean
+-- b: 2nd boolean
 ```
 
 ```elm

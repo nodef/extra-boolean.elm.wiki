@@ -6,8 +6,8 @@ Check if any value is false. [:newspaper:] [:blue_book:]
 
 ```elm
 nand[n] a b ...
--- a: a boolean value
--- b: another boolean value
+-- a: 1st boolean
+-- b: 2nd boolean
 ```
 
 ```elm
