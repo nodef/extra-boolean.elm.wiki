@@ -13,16 +13,16 @@ count[n] a b ...
 import Boolean exposing (..)
 
 count True True
--- 2
+-- 2   ^    ^
 
 count True False
--- 1
+-- 1   ^
 
-count False True
--- 1
+count4 True True True False
+-- 3    ^    ^    ^
 
-count False False
--- 0
+count4 False True False False
+-- 1          ^
 ```
 
 <br>

@@ -16,13 +16,13 @@ import Boolean exposing (..)
 nor False False
 -- True
 
-nor True True
--- False
-
 nor True False
 -- False
 
-nor False True
+nor4 False False False False
+-- True
+
+nor4 False False True False
 -- False
 ```
 

@@ -10,18 +10,13 @@ parse s
 ```elm
 import Boolean exposing (..)
 
+parse "1"
 parse "truthy"
--- True
-
 parse "not off"
 -- True
 
 parse "not true"
--- False
-
 parse "inactive"
--- False
-
 parse "disabled"
 -- False
 ```

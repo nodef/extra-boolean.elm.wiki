@@ -16,13 +16,13 @@ import Boolean exposing (..)
 nand True False
 -- True
 
-nand False True
--- True
-
-nand False False
--- True
-
 nand True True
+-- False
+
+nand4 True True False True
+-- True
+
+nand4 True True True True
 -- False
 ```
 

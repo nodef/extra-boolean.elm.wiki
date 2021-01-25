@@ -19,10 +19,10 @@ and True True
 and True False
 -- False
 
-and False True
--- False
+and4 True True True True
+-- True
 
-and False False
+and4 True False True True
 -- False
 ```
 

@@ -16,13 +16,13 @@ import Boolean exposing (..)
 xor True False
 -- True
 
-xor False True
--- True
-
 xor True True
 -- False
 
-xor False False
+xor4 True True True False
+-- True
+
+xor4 True True True True
 -- False
 ```
 

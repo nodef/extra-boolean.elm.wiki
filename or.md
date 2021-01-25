@@ -13,16 +13,16 @@ or[n] a b ...
 ```elm
 import Boolean exposing (..)
 
-or True True
--- True
-
 or True False
 -- True
 
-or False True
+or False False
+-- False
+
+or4 False True False True
 -- True
 
-or False False
+or4 False False False False
 -- False
 ```
 

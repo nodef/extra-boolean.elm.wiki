@@ -16,13 +16,13 @@ import Boolean exposing (..)
 xnor True True
 -- True
 
-xnor False False
--- True
-
-xnor True False
+xnor False True
 -- False
 
-xnor False True
+xnor4 True True False False
+-- True
+
+xnor4 True True True False
 -- False
 ```
 
