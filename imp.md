@@ -32,7 +32,7 @@ imp True False
 
 ## References
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Imp operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
 - [IMPLY gate](https://en.wikipedia.org/wiki/IMPLY_gate)
 - [Material conditional](https://en.wikipedia.org/wiki/Material_conditional)

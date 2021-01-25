@@ -32,7 +32,7 @@ or4 False False False False
 
 ## References
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Or operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/or-operator)
 - [OR gate](https://en.wikipedia.org/wiki/OR_gate)
 - [Logical disjunction](https://en.wikipedia.org/wiki/Logical_disjunction)

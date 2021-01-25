@@ -31,7 +31,7 @@ eq True False
 
 ## References
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Eqv operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/eqv-operator)
 - [Logical biconditional]: https://en.wikipedia.org/wiki/Logical_biconditional
 - [Logical equality](https://en.wikipedia.org/wiki/Logical_equality)

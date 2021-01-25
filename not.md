@@ -24,7 +24,7 @@ not True
 
 ## References
 
-- [Boolean opeartors: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
+- [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/Boolean.htm)
 - [Not operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/not-operator)
 - [NOT gate](https://en.wikipedia.org/wiki/Inverter_(logic_gate))
 - [Logical negation](https://en.wikipedia.org/wiki/Logical_negation)
