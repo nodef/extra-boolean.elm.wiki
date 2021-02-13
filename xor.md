@@ -1,4 +1,5 @@
 Check if odd no. of values are true. [:newspaper:] [:blue_book:]
+
 > Similar: [xor], [xnor].<br>
 > Similar: [and], [or], [not], [xor].
 

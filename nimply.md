@@ -1,4 +1,5 @@
 Check if antecedent ⇏ consequent (a ⇏ b). [:newspaper:] [:blue_book:]
+
 > Similar: [imply], [nimply].<br>
 > Similar: [imply], [eq].
 

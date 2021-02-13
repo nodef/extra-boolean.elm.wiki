@@ -1,4 +1,5 @@
 Check if value is false. [:newspaper:] [:blue_book:]
+
 > Similar: [and], [or], [not], [xor].
 
 <br>
