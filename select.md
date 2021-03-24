@@ -1,4 +1,4 @@
-Check if ith value is true. [:newspaper:] [:blue_book:]
+Checks if ith value is true. [:newspaper:] [:blue_book:]
 
 <br>
 

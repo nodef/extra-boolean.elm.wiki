@@ -1,4 +1,4 @@
-Check if even no. of values are true. [:newspaper:] [:blue_book:]
+Checks if even no. of values are true. [:newspaper:] [:blue_book:]
 
 > Similar: [xor], [xnor].<br>
 > Similar: [and], [or], [not], [xor].

@@ -1,4 +1,4 @@
-Check if any value is false. [:newspaper:] [:blue_book:]
+Checks if any value is false. [:newspaper:] [:blue_book:]
 
 > Similar: [and], [nand].<br>
 > Similar: [and], [or], [not], [xor].
